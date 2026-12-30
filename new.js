@@ -1,5 +1,15 @@
 /* written by update.mjs, do not edit */
 window.KCA_NEW={
+ "n_cb8QL-Ojras": {
+  "title": "دن رات، موسم، ٹائم زون اور GPS | معاشرتی علوم Social Studies",
+  "full": " دن رات، موسم، ٹائم زون اور GPS | معاشرتی علوم Social Studies | Class 5 to 8| Khan Children Academy",
+  "cls": "c5",
+  "cls2": "c8",
+  "subject": "معاشرتی علوم",
+  "url": "https://www.youtube.com/watch?v=cb8QL-Ojras",
+  "note": "",
+  "at": 1798642842000
+ },
  "n_Qxx3ep_6WO4": {
   "title": "گڑیا اور شہد 🐝 ننھی مکھی کا گیت | Urdu Poem for Kids",
   "full": "گڑیا اور شہد 🐝 ننھی مکھی کا گیت | Urdu Poem for Kids",
