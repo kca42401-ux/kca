@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="ur" dir="rtl"><head><meta charset="utf-8">
+<html lang="ur" dir="rtl" translate="no" class="notranslate"><head><meta charset="utf-8">
 <title>خان چلڈرن اکیڈمی: ویڈیوز اور مشقیں</title>
 <meta name="description" content="خان چلڈرن اکیڈمی کی تعلیمی ویڈیوز اور مشقیں، پلے گروپ سے دسویں تک">
-<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-icon.png"><meta name="theme-color" content="#082b52"><meta name="apple-mobile-web-app-title" content="KCA">
+<meta name="google" content="notranslate"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-icon.png"><meta name="theme-color" content="#082b52"><meta name="apple-mobile-web-app-title" content="KCA">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Red+Hat+Text:wght@400;600&display=swap">
 <style>
@@ -144,9 +144,9 @@ const V={
 today(){
   const t=day(),hw=list('homework').filter(h=>h.due>=t),ls=list('lessons'),qz=list('quizzes'),ps=pupils(),c=(l,k)=>l.filter(x=>inC(x,k)).length;
   const num=(x,w)=>`<span>${x?n(x):'<span class="mut">–</span>'}</span>`;
-  return`<div class="figs"><div><b class="n">${staff?ps.length:ls.length}</b><span>${staff?'بچے':'اسباق'}</span></div><div><b class="n">${CK.filter(k=>c(ls,k)).length}</b><span>جماعتیں</span></div><div><b class="n">${staff?ls.length:qz.length}</b><span>${staff?'اسباق اور ویڈیوز':'مشقیں'}</span></div></div>
+  return`<div class="figs"><div><b class="n">${staff?ps.length:ls.length}</b><span>${staff?'بچے':'اسباق'}</span></div><div><b class="n">${CK.length}</b><span>جماعتیں</span></div><div><b class="n">${staff?ls.length:qz.length}</b><span>${staff?'اسباق اور ویڈیوز':'مشقیں'}</span></div></div>
   ${staff?'<div class="bar"><button class="pri" data-a="hw">ہوم ورک دیں</button><button data-a="lesson">ویڈیو یا سبق ڈالیں</button><button data-a="quiz">مشق بنائیں</button></div>':''}
-  <h2>جماعتیں</h2><div class="cg mut"><span>جماعت</span><span>اسباق</span><span>مشقیں</span></div>${CK.map(k=>`<div class="cg"><button class="nm" data-a="goCls" data-id="${k}">${CL[k]}</button>${num(c(ls,k))}${num(c(qz,k))}</div>`).join('')}`},
+  <h2>جماعتیں</h2><div class="cg mut"><span>جماعت</span><span>اسباق</span><span>مشقیں</span></div>${CK.map(k=>`<div class="cg"><button class="nm" data-a="goCls" data-id="${k}">${CL[k]}</button>${num(c(ls,k)+ls.filter(x=>!x.cls).length)}${num(c(qz,k)+qz.filter(x=>!x.cls).length)}</div>`).join('')}`},
 lessons(){
   const A=list('lessons').filter(mine),S=[...new Set(A.map(x=>x.subject).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ur'));if(U.sub&&!S.includes(U.sub))U.sub='';
   return`<h2>اسباق اور ویڈیوز</h2><div class="bar">${clsSel()}<label>مضمون<select id="s-sub" data-u="sub">${opts(same(S),U.sub,'سب مضامین')}</select></label><label>عنوان سے تلاش<input id="l-q" value="${e(U.lq||'')}"></label><span class="sp"></span>${staff?'<button class="pri" data-a="lesson">نیا سبق</button>':''}</div>${lesList(A)}`},
