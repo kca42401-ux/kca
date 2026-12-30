@@ -1,5 +1,16 @@
 /* written by update.mjs, do not edit */
 window.KCA_NEW={
+ "n_Qxx3ep_6WO4": {
+  "title": "گڑیا اور شہد 🐝 ننھی مکھی کا گیت | Urdu Poem for Kids",
+  "full": "گڑیا اور شہد 🐝 ننھی مکھی کا گیت | Urdu Poem for Kids",
+  "cls": "pg",
+  "cls2": "kg",
+  "subject": "نظمیں",
+  "url": "https://www.youtube.com/watch?v=Qxx3ep_6WO4",
+  "note": "",
+  "at": 1798634948000,
+  "short": 1
+ },
  "n_RBTf9euo3bs": {
   "title": "انیس ڈاکٹروں نے کہا: نہیں! پھر شوکت خانم کیسے بنا؟ | اردو ڈاکومنٹری",
   "full": "انیس ڈاکٹروں نے کہا: نہیں! پھر شوکت خانم کیسے بنا؟ | اردو ڈاکومنٹری",
