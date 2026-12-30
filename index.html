@@ -24,7 +24,7 @@ button,.btn{min-height:46px;border:1px solid var(--line);border-radius:8px;backg
 .bar label{display:block;font-size:15px;flex:0 1 190px}.bar .sp{flex:1}
 .scroll{overflow-x:auto}[hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+.cls{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}.cls button{min-height:56px;width:100%}</style></head><body>
 <style>
 header{background:var(--navy);color:#fff}
 header .w{padding-top:16px}
@@ -144,9 +144,9 @@ const V={
 today(){
   const t=day(),hw=list('homework').filter(h=>h.due>=t),ls=list('lessons'),qz=list('quizzes'),ps=pupils(),c=(l,k)=>l.filter(x=>inC(x,k)).length;
   const num=(x,w)=>`<span>${x?n(x):'<span class="mut">–</span>'}</span>`;
-  return`<div class="figs"><div><b class="n">${staff?ps.length:ls.length}</b><span>${staff?'بچے':'اسباق'}</span></div><div><b class="n">${CK.length}</b><span>جماعتیں</span></div><div><b class="n">${staff?ls.length:qz.length}</b><span>${staff?'اسباق اور ویڈیوز':'مشقیں'}</span></div></div>
+  return`<div class="figs"><div><b class="n">${staff?ps.length:ls.length}</b><span>${staff?'بچے':'ویڈیوز'}</span></div><div><b class="n">${CK.length}</b><span>جماعتیں</span></div><div><b class="n">${staff?ls.length:qz.length}</b><span>${staff?'اسباق اور ویڈیوز':'مشقیں'}</span></div></div>
   ${staff?'<div class="bar"><button class="pri" data-a="hw">ہوم ورک دیں</button><button data-a="lesson">ویڈیو یا سبق ڈالیں</button><button data-a="quiz">مشق بنائیں</button></div>':''}
-  <h2>جماعتیں</h2><div class="cg mut"><span>جماعت</span><span>اسباق</span><span>مشقیں</span></div>${CK.map(k=>`<div class="cg"><button class="nm" data-a="goCls" data-id="${k}">${CL[k]}</button>${num(c(ls,k)+ls.filter(x=>!x.cls).length)}${num(c(qz,k)+qz.filter(x=>!x.cls).length)}</div>`).join('')}`},
+  <h2>جماعتیں</h2><p class="mut">اپنی جماعت پر دبائیں، اس کے اسباق کھل جائیں گے۔</p><div class="cls">${CK.map(k=>`<button data-a="goCls" data-id="${k}">${CL[k]}</button>`).join('')}</div>`},
 lessons(){
   const A=list('lessons').filter(mine),S=[...new Set(A.map(x=>x.subject).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ur'));if(U.sub&&!S.includes(U.sub))U.sub='';
   return`<h2>اسباق اور ویڈیوز</h2><div class="bar">${clsSel()}<label>مضمون<select id="s-sub" data-u="sub">${opts(same(S),U.sub,'سب مضامین')}</select></label><label>عنوان سے تلاش<input id="l-q" value="${e(U.lq||'')}"></label><span class="sp"></span>${staff?'<button class="pri" data-a="lesson">نیا سبق</button>':''}</div>${lesList(A)}`},
