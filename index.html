@@ -79,7 +79,7 @@ dialog.play{width:min(1000px,96vw);padding:clamp(20px,4vw,48px)}.qq{font-size:cl
 </style>
 <footer><div class="w"><p class="mut">خان چلڈرن اکیڈمی، جہاں امید خوابوں سے جڑتی ہے <button id="try" hidden></button></p><span><img src="sunrise-motto.png" alt="جہاں امید خوابوں سے جڑتی ہے"></span></div></footer>
 <dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
-<script src="content.js"></script>
+<script src="content.js"></script><script src="new.js"></script>
 <script>/* website copy: read only, content comes from content.js, no children's records */
 window.claude={use:async k=>k=='user'?{canEdit:async()=>false}:k=='db'?{collection:c=>({onSnapshot(cb){const o=KCA[c]||{},docs=Object.keys(o).map(id=>({id,exists:true,data:()=>o[id]}));setTimeout(()=>cb({docs,size:docs.length,metadata:{fromCache:false}}),0);return()=>{}}})}:null};</script>
 <script>{
