@@ -1,5 +1,15 @@
 /* written by update.mjs, do not edit */
 window.KCA_NEW={
+ "n_sMI997YEVFU": {
+  "title": "حروفِ تہجی کا گیت | ا سے ث تک | بچوں کا اردو گیت",
+  "full": "حروفِ تہجی کا گیت | ا سے ث تک | بچوں کا اردو گیت | KCA",
+  "cls": "",
+  "cls2": "",
+  "subject": "اردو",
+  "url": "https://www.youtube.com/watch?v=sMI997YEVFU",
+  "note": "",
+  "at": 1798811747000
+ },
  "n_cb8QL-Ojras": {
   "title": "دن رات، موسم، ٹائم زون اور GPS | معاشرتی علوم Social Studies",
   "full": " دن رات، موسم، ٹائم زون اور GPS | معاشرتی علوم Social Studies | Class 5 to 8| Khan Children Academy",
